@@ -1,0 +1,7 @@
+name,hazard,population,slope,rainfall,water_level
+Ratnapura,flood,15000,0.4,120,1.2
+Kalutara,flood,12000,0.2,100,1.0
+Colombo,flood,30000,0.1,80,0.6
+Kegalle,landslide,8000,0.8,110,0.0
+Badulla,landslide,6000,0.9,90,0.0
+Galle,flood,10000,0.2,70,0.5
